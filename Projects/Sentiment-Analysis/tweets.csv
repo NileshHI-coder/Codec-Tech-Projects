@@ -1,0 +1,25 @@
+tweet,sentiment
+I love this product,positive
+This is amazing,positive
+Very happy with the service,positive
+Excellent work,positive
+Fantastic experience,positive
+I am very satisfied,positive
+Great application,positive
+Wonderful support,positive
+I hate this app,negative
+Very bad experience,negative
+This is terrible,negative
+Worst service ever,negative
+I am disappointed,negative
+Poor quality product,negative
+Not worth the money,negative
+Extremely frustrating,negative
+It is okay,neutral
+Nothing special,neutral
+The product is average,neutral
+Just another day,neutral
+It works as expected,neutral
+Neither good nor bad,neutral
+Average experience,neutral
+No strong opinion,neutral
